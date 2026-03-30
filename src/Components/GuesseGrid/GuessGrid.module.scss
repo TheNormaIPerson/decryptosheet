@@ -1,0 +1,15 @@
+.grid {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(4, 1fr);
+
+  margin: auto;
+  @for $i from 1 to 9 {
+    > div:nth-child(#{$i}) {
+      //   background-color: hsl((360 / 8) * ($i - 1), 70%, 50%);
+    }
+  }
+}

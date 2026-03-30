@@ -1,0 +1,66 @@
+.sheet {
+  display: inline-grid;
+  grid-template-rows: 0.1fr 1fr 0.4fr;
+  box-sizing: border-box;
+  height: 100dvh;
+  aspect-ratio: 1 / 1.414;
+
+  @media (max-aspect-ratio: 1 / 1.414) {
+    width: 100dvw;
+    aspect-ratio: auto;
+    grid-template-rows: 0.1fr 1fr 0.25fr;
+  }
+  padding: 0.75em;
+}
+.W {
+  background: #f1f1f1;
+}
+.B {
+  background: #555;
+  .title {
+    color: white;
+  }
+}
+.title {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  font-size: 1.25em;
+  line-height: 1em;
+  padding: 0 1em;
+  font-family: "Pixel Digivolve", sans-serif;
+  font-weight: 100;
+  img {
+    height: 75px;
+    transform: rotateY(180deg);
+  }
+  input {
+    padding: 1em;
+    width: 100%;
+    outline: none;
+  }
+}
+.flip {
+  margin: 0 0.5em;
+  font-size: 1.5em;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: scale 0.15s;
+  &:active {
+    scale: 0.8;
+  }
+}
+
+.W .flip {
+  background: #555555;
+  color: white;
+}
+.B .flip {
+  background: #f1f1f1;
+  color: black;
+}
