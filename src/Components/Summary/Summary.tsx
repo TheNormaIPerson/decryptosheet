@@ -1,4 +1,4 @@
-import React, { useContext } from "react";
+import { useContext } from "react";
 import { AppContext } from "../../AppContext";
 import classes from "./Summary.module.scss";
 import PaperBG from "../PaperBG/PaperBG";

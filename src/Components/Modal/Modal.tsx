@@ -1,8 +1,4 @@
-import React, {
-  useState,
-  type PropsWithChildren,
-  type ReactElement,
-} from "react";
+import { useState, type PropsWithChildren, type ReactElement } from "react";
 import classes from "./Modal.module.scss";
 import { ModalContext } from "./ModalContext";
 interface ModalProps {

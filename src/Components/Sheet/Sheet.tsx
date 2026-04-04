@@ -2,7 +2,7 @@ import GuessGrid from "../GuesseGrid/GuessGrid";
 import Summary from "../Summary/Summary";
 import classes from "./Sheet.module.scss";
 import dude from "../../assets/dude.png";
-import { useContext, useRef, useState } from "react";
+import { useContext } from "react";
 import { AppContext } from "../../AppContext";
 export default function Sheet() {
   const { swapSheet, activeSheet } = useContext(AppContext)!;

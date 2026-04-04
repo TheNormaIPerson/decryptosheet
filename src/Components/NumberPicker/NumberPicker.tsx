@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from "react";
+import { useCallback, useState } from "react";
 import classes from "./NumberPicker.module.scss";
 import { useClickOutside } from "../../Hooks/useClickOutside";
 interface NumberPickerProps {
@@ -30,7 +30,9 @@ export default function NumberPicker({
                 <button
                   key={i}
                   className={
-                    classes.pick + " " + (i === val - 1 && classes.picked)
+                    classes.pick +
+                    " " +
+                    (val !== undefined && i === val - 1 && classes.picked)
                   }
                   onClick={() => onPick(i + 1)}
                 >
