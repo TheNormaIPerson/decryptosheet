@@ -1,13 +1,13 @@
 .sheet {
   display: inline-grid;
-  grid-template-rows: 0.1fr 1fr 0.4fr;
+  grid-template-rows: 0.1fr 1fr 0.9fr;
   box-sizing: border-box;
   height: 100dvh;
   aspect-ratio: 1 / 1.414;
 
   @media (max-aspect-ratio: 1 / 1.414) {
     width: 100dvw;
-    border: 5px solid red;
+    // border: 5px solid red;
     overflow: auto;
     aspect-ratio: auto;
   }

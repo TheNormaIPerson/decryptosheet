@@ -2,7 +2,7 @@ import { useCallback, useState } from "react";
 import classes from "./NumberPicker.module.scss";
 import { useClickOutside } from "../../Hooks/useClickOutside";
 interface NumberPickerProps {
-  onPick: (num: number) => void;
+  onPick: (num: number | undefined) => void;
   val: number | undefined;
 }
 
@@ -23,7 +23,9 @@ export default function NumberPicker({
       {open && (
         <div className={classes.picks}>
           <>
-            <button className={classes.pick}>🛇</button>
+            <button className={classes.pick} onClick={() => onPick(undefined)}>
+              🛇
+            </button>
             {Array(4)
               .fill("")
               .map((_, i) => (
