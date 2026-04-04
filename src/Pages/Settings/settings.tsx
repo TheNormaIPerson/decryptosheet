@@ -1,4 +1,3 @@
-import React from "react";
 import ClearSheetButton from "../../Components/ClearSheetButton/clearSheetButton";
 import classes from "./Settings.module.scss";
 import githubIcon from "../../assets/github.svg";

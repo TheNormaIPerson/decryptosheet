@@ -19,7 +19,7 @@ export default function NumberPicker({
       ref={outsideClickRef}
       onClick={() => setOpen((prev) => !prev)}
     >
-      <div>{val}</div>
+      <div className={classes.square}>{val}</div>
       {open && (
         <div className={classes.picks}>
           <>

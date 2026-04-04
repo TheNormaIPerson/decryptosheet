@@ -7,8 +7,9 @@
 
   @media (max-aspect-ratio: 1 / 1.414) {
     width: 100dvw;
+    border: 5px solid red;
+    overflow: auto;
     aspect-ratio: auto;
-    grid-template-rows: 0.1fr 1fr 0.25fr;
   }
   padding: 0.75em;
 }

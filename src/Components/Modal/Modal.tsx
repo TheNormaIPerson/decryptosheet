@@ -4,9 +4,11 @@ import React, {
   type ReactElement,
 } from "react";
 import classes from "./Modal.module.scss";
+import { ModalContext } from "./ModalContext";
 interface ModalProps {
   trigger: ({ onClick }: { onClick: () => void }) => ReactElement;
 }
+
 export default function Modal({
   trigger,
   children,
@@ -18,7 +20,9 @@ export default function Modal({
       {open && (
         <>
           <div className={classes.darken} onClick={() => setOpen(false)} />
-          <div className={classes.modal}>{children}</div>
+          <ModalContext value={{ isOpen: open, close: () => setOpen(false) }}>
+            <div className={classes.modal}>{children}</div>
+          </ModalContext>
         </>
       )}
     </>
